@@ -1,0 +1,2 @@
+= Documentation =
+* [[Sample generation using MadGraph]]

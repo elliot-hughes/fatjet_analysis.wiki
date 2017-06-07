@@ -1,4 +1,4 @@
-= Set up =
+= Setting up MadGraph =
 # [https://launchpad.net/mg5amcnlo Download the latest version] of MadGraph.
 # Extract the files with something like <code>tar -xvzf MG5_aMC_v2.x.y.tar.gz</code>.
 # Test that the code works by entering the main MadGraph directory and running <code>bin/mg5_aMC</code>.

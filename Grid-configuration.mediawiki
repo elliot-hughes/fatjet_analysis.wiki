@@ -1,0 +1,2 @@
+In order to access remote data, you need to configure your Grid settings:
+# [Obtain and install a Grid certificate](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert)

@@ -1,2 +1,3 @@
 = Documentation =
+* [[Grid configuration]]
 * [[Sample generation using MadGraph]]

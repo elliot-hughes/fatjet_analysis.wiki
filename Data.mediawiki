@@ -2,3 +2,5 @@
 I found the following (golden JSON) run ranges for each <code>jetht</code> subprocess by querying DAS (by hand). ''I started writing code to do this for me, but I got lazy.''
 * <code>jetht16b</code>: 273158&ndash;275376
 * <code>jetht16c</code>: 275657&ndash;276283
+* <code>jetht16d</code>: 276315&ndash;276811
+* <code>jetht16e</code>: 276831&ndash;277420

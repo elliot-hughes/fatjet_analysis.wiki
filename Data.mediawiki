@@ -3,12 +3,13 @@ I found the following (golden JSON) run ranges for each <code>jetht</code> subpr
 
 == JetHT 2015 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions15/13TeV/Reprocessing/Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt <code>Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt</code>]
+* '''Total''':
 * <code>jetht15c</code>: 
 * <code>jetht15d</code>: 
 
 == JetHT 2016 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt <code>Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt</code>]
-* Total: 273158&ndash;284044, 35.545 fb<sup>-1</sup>
+* '''Total''': 273158&ndash;284044, 35.545 fb<sup>-1</sup>
 * <code>jetht16b</code>: 273158&ndash;275376, 5.445 fb<sup>-1</sup>
 * <code>jetht16c</code>: 275657&ndash;276283, 2.396 fb<sup>-1</sup>
 * <code>jetht16d</code>: 276315&ndash;276811, 4.256 fb<sup>-1</sup>

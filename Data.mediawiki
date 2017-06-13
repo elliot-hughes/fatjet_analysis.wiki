@@ -3,9 +3,9 @@ I found the following (golden JSON) run ranges for each <code>jetht</code> subpr
 
 == JetHT 2015 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions15/13TeV/Reprocessing/Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt <code>Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt</code>]
-* '''Total''':
-* <code>jetht15c</code>: 
-* <code>jetht15d</code>: 
+* '''Total''': 254231&ndash;260627, 
+* <code>jetht15c</code>: 254231&ndash;254914,
+* <code>jetht15d</code>: 256630&ndash;260627, 
 
 == JetHT 2016 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt <code>Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt</code>]

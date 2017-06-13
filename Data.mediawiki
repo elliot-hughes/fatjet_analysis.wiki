@@ -4,3 +4,7 @@ I found the following (golden JSON) run ranges for each <code>jetht</code> subpr
 * <code>jetht16c</code>: 275657&ndash;276283
 * <code>jetht16d</code>: 276315&ndash;276811
 * <code>jetht16e</code>: 276831&ndash;277420
+* <code>jetht16f</code>: 277981&ndash;278808
+* <code>jetht16g</code>: 278820&ndash;280385
+* <code>jetht16ha</code>: 281613&ndash;284035
+* <code>jetht16hb</code>: 284036&ndash;284044

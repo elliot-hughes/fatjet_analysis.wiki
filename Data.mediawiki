@@ -8,11 +8,12 @@ Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certif
 
 == JetHT 2016 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt <code>Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt</code>]
-* <code>jetht16b</code>: 273158&ndash;275376
-* <code>jetht16c</code>: 275657&ndash;276283
-* <code>jetht16d</code>: 276315&ndash;276811
-* <code>jetht16e</code>: 276831&ndash;277420
-* <code>jetht16f</code>: 277981&ndash;278808
-* <code>jetht16g</code>: 278820&ndash;280385
-* <code>jetht16ha</code>: 281613&ndash;284035
-* <code>jetht16hb</code>: 284036&ndash;284044
+* Total: 273158&ndash;284044, 35.545 fb<sup>-1</sup>
+* <code>jetht16b</code>: 273158&ndash;275376, 5.445 fb<sup>-1</sup>
+* <code>jetht16c</code>: 275657&ndash;276283, 2.396 fb<sup>-1</sup>
+* <code>jetht16d</code>: 276315&ndash;276811, 4.256 fb<sup>-1</sup>
+* <code>jetht16e</code>: 276831&ndash;277420, 4.054 fb<sup>-1</sup>
+* <code>jetht16f</code>: 277981&ndash;278808, 3.105 fb<sup>-1</sup>
+* <code>jetht16g</code>: 278820&ndash;280385, 7.544 fb<sup>-1</sup>
+* <code>jetht16ha</code>: 281613&ndash;284035, 8.529 fb<sup>-1</sup>
+* <code>jetht16hb</code>: 284036&ndash;284044, 0.217 fb<sup>-1</sup>

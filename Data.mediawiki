@@ -21,8 +21,14 @@ Normtag: <code>/afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json<
 * <code>jetht16ha</code>: 281613&ndash;284035, 8.529 fb<sup>-1</sup>
 * <code>jetht16hb</code>: 284036&ndash;284044, 0.217 fb<sup>-1</sup>
 
-= Resources =
+= Calculating luminosities =
+== Set up ==
+In order to use <code>brilcalc</code>, you need to install <code>brilsw</code> and add a line to your <code>$PATH</code> variable. The instructions for this procedure are available on the [https://twiki.cern.ch/twiki/bin/view/TOTEM/CMSbril#How_to_download_luminosity_and_b CMS BRIL Twiki].
+
+==Example ==
 The full command to get the 2016 luminosity is
 <pre>brilcalc lumi --normtag /afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt -u /fb </pre>
+
+== Resources ==
 * Official 2016 documentation [https://hypernews.cern.ch/HyperNews/CMS/get/luminosity/688.html was sent to the Luminosity HyperNews].
 * [https://twiki.cern.ch/twiki/bin/view/TOTEM/CMSbril CMS BRIL Twiki page]

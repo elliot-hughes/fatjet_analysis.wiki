@@ -1,6 +1,8 @@
 = Run ranges and luminosities =
 I found the following (golden JSON) run ranges for each <code>jetht</code> subprocess by querying DAS (by hand). ''I started writing code to do this for me, but I got lazy.'' I used <code>brilcalc</code> to get the luminosities.
 
+The sum total luminosity (2015 + 2016) is '''38.180 fb<sup>-1</sup>'''.
+
 == JetHT 2015 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions15/13TeV/Reprocessing/Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt <code>Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt</code>]
 

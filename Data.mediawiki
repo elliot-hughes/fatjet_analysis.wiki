@@ -32,5 +32,5 @@ The full command to get the 2016 luminosity is
 <pre>brilcalc lumi --normtag /afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt -u /fb </pre>
 
 == Resources ==
-* [https://twiki.cern.ch/twiki/bin/view/CMS/TWikiLUM Official configuration Twiki page]
+* [https://twiki.cern.ch/twiki/bin/view/CMS/TWikiLUM Official configuration Twiki page] (normtags, uncertainties)
 * [https://twiki.cern.ch/twiki/bin/view/TOTEM/CMSbril CMS BRIL Twiki page]

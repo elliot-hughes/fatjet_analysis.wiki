@@ -3,9 +3,11 @@ I found the following (golden JSON) run ranges for each <code>jetht</code> subpr
 
 == JetHT 2015 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions15/13TeV/Reprocessing/Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt <code>Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt</code>]
-* '''Total''': 254231&ndash;260627, 2.183 fb<sup>-1</sup>
-* <code>jetht15c</code>: 254231&ndash;254914, 0.016 fb<sup>-1</sup>
-* <code>jetht15d</code>: 256630&ndash;260627, 2.166 fb<sup>-1</sup>
+
+Normtag: <code>/afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json</code>
+* '''Total''': 254231&ndash;260627, 2.258 fb<sup>-1</sup>
+* <code>jetht15c</code>: 254231&ndash;254914, 0.017 fb<sup>-1</sup>
+* <code>jetht15d</code>: 256630&ndash;260627, 2.241 fb<sup>-1</sup>
 
 == JetHT 2016 ==
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt <code>Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt</code>]

@@ -33,4 +33,4 @@ The full command to get the 2016 luminosity is
 
 == Resources ==
 * [https://twiki.cern.ch/twiki/bin/view/CMS/TWikiLUM Official configuration Twiki page] (normtags, uncertainties)
-* [https://twiki.cern.ch/twiki/bin/view/TOTEM/CMSbril CMS BRIL Twiki page]
+* [https://twiki.cern.ch/twiki/bin/view/TOTEM/CMSbril CMS BRIL Twiki page] (installation, tool documentation)

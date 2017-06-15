@@ -11,8 +11,8 @@ Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certif
 Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt <code>Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt</code>]
 
 Normtag: <code>/afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json</code>
-* '''Total''': 273158&ndash;284044, 35.545 fb<sup>-1</sup>
-* <code>jetht16b</code>: 273158&ndash;275376, 5.445 fb<sup>-1</sup>
+* '''Total''': 273158&ndash;284044, 35.922 fb<sup>-1</sup>
+* <code>jetht16b</code>: 273158&ndash;275376, 5.751 fb<sup>-1</sup>
 * <code>jetht16c</code>: 275657&ndash;276283, 2.396 fb<sup>-1</sup>
 * <code>jetht16d</code>: 276315&ndash;276811, 4.256 fb<sup>-1</sup>
 * <code>jetht16e</code>: 276831&ndash;277420, 4.054 fb<sup>-1</sup>

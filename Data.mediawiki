@@ -13,7 +13,7 @@ Luminosity mask: [https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certif
 Normtag: <code>/afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json</code>
 * '''Total''': 273158&ndash;284044, 35.922 fb<sup>-1</sup>
 * <code>jetht16b</code>: 273158&ndash;275376, 5.751 fb<sup>-1</sup>
-* <code>jetht16c</code>: 275657&ndash;276283, 2.396 fb<sup>-1</sup>
+* <code>jetht16c</code>: 275657&ndash;276283, 2.573 fb<sup>-1</sup>
 * <code>jetht16d</code>: 276315&ndash;276811, 4.256 fb<sup>-1</sup>
 * <code>jetht16e</code>: 276831&ndash;277420, 4.054 fb<sup>-1</sup>
 * <code>jetht16f</code>: 277981&ndash;278808, 3.105 fb<sup>-1</sup>
@@ -30,5 +30,5 @@ The full command to get the 2016 luminosity is
 <pre>brilcalc lumi --normtag /afs/cern.ch/user/l/lumipro/public/Normtags/normtag_PHYSICS.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_23Sep2016ReReco_Collisions16_JSON.txt -u /fb </pre>
 
 == Resources ==
-* Official 2016 documentation [https://hypernews.cern.ch/HyperNews/CMS/get/luminosity/688.html was sent to the Luminosity HyperNews].
+* [https://twiki.cern.ch/twiki/bin/view/CMS/TWikiLUM Official configuration Twiki page]
 * [https://twiki.cern.ch/twiki/bin/view/TOTEM/CMSbril CMS BRIL Twiki page]

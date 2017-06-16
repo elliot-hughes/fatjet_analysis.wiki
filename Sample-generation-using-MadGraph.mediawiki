@@ -8,6 +8,6 @@
 == HEXCMS set up ==
 If you're planning on running MadGraph using Condor at HEXCMS, make sure the following values are set in <code>input/mg5_configuration.txt</code>:
 <pre>
-# run_mode = 1
-# cluster_queue = none
+ run_mode = 1
+ cluster_queue = none
 </pre>

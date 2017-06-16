@@ -11,3 +11,8 @@ If you're planning on running MadGraph using Condor at HEXCMS, make sure the fol
 run_mode = 1
 cluster_queue = none
 </pre>
+And, or course, don't forget to give yourself access to the condor commands with
+<pre>
+source /condor/HTCondor/current/condor.sh
+</pre>
+(If you haven't already, add this to your <code>.bashrc</code>.)

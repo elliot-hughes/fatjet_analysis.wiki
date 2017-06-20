@@ -3,7 +3,7 @@
 # Extract the files with something like <code>tar -xvzf MG5_aMC_v2.x.y.tar.gz</code>.
 # Test that the code works by entering the main MadGraph directory and running <code>bin/mg5_aMC</code>.
 #* This command leaves you on a MadGraph commandline. If you're a noob, you can run <code>tutorial</code> on this commandline to learn about MadGraph. If you just want to go back to the shell, you can type <code>quit</code>.
-# [https://github.com/elliot-hughes/rpvmssm_ufo Download the <code>RPVMSSM_UFO</code> model] and put it into the <code>models</code> directory.
+# [https://github.com/elliot-hughes/rpvmssm_ufo Download the <code>RPVMSSM_UFO</code> model], and put it into the <code>models</code> directory.
 
 == HEXCMS setup ==
 If you're planning on running MadGraph using Condor at HEXCMS, make sure the following values are set in <code>input/mg5_configuration.txt</code>:

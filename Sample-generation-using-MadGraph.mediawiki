@@ -15,4 +15,4 @@ And, or course, don't forget to give yourself access to the condor commands with
 <pre>
 source /condor/HTCondor/current/condor.sh
 </pre>
-(If you haven't already, add this to your <code>.bashrc</code>.)
+(If you haven't already, add the above line to your <code>.bashrc</code>.)

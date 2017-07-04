@@ -1,8 +1,11 @@
+= Set up =
 To make a new EDAnalyzer template, run
 <pre>
 mkedanlzr name
 </pre>
 
+= Examples =
+== Outputting a histogram ==
 To configure an output histogram file, add the following line to the configuration file:
 <pre>
 process.TFileService = cms.Service("TFileService", fileName=cms.string('histograms.root'))

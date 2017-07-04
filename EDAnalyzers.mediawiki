@@ -7,3 +7,14 @@ To configure an output histogram file, add the following line to the configurati
 <pre>
 process.TFileService = cms.Service("TFileService", fileName=cms.string('histograms.root'))
 </pre>
+and the following to your module:
+<pre>
+#include "FWCore/ServiceRegistry/interface/Service.h"
+#include "CommonTools/UtilAlgos/interface/TFileService.h"
+#include "TH1.h"
+[...]
+TH1F* h;
+[...]
+edm::Service<TFileService> fs;
+h = fs->make<TH1F>("name", "title", 100, 0, 0);
+</pre>

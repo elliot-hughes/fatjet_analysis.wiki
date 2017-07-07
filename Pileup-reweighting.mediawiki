@@ -5,7 +5,7 @@ This prescription follows instructions detailed on the [https://twiki.cern.ch/tw
 In order to calculate pile-up re-weighting factors (the next step), you need to first instantiate a <code>edm::LumiReWeighting</code> object from two, independent, inputs: the pile-up distribution measured in the data, and the pile-up distribution used in MC generation.
 
 === Step 1.1: getting the data distribution ===
-The 2016 data distribution is calculated on LXPLUS by running
+The 2016 data distribution is calculated on LXPLUS, in a CMSSW environment, by running
 <pre>
 pileupCalc.py -i luminosity_mask.json --inputLumiJSON /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/PileUp/pileup_latest.txt  --calcMode true --minBiasXsec 69200 --maxPileupBin 75 --numPileupBins 75  pileup_distribution_data16.root
 </pre>

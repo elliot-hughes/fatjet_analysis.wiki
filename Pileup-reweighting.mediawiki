@@ -1,5 +1,5 @@
 = Prescription =
-This prescription follows instructions detailed in the [https://twiki.cern.ch/twiki/bin/viewauth/CMS/PileupMCReweightingUtilities#Reweighting_Details official Twiki page].
+This prescription follows instructions detailed on the [https://twiki.cern.ch/twiki/bin/viewauth/CMS/PileupMCReweightingUtilities#Reweighting_Details PileupMCReweightingUtilities Twiki page].
 
 == Step 1: preparation ==
 In order to calculate pile-up re-weighting factors (the next step), you need to first instantiate a <code>edm::LumiReWeighting</code> object from two, independent, inputs: the pile-up distribution measured in the data, and the pile-up distribution used in MC generation.

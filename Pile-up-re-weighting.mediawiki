@@ -1,0 +1,19 @@
+= Prescription =
+This prescription follows instructions detailed in the [https://twiki.cern.ch/twiki/bin/viewauth/CMS/PileupMCReweightingUtilities#Reweighting_Details official Twiki page].
+
+== Step 1: preparation ==
+In order to calculate pile-up re-weighting factors (the next step), you need to first instantiate a <code>edm::LumiReWeighting</code> object from two, independent, inputs: the pile-up distribution measured in the data, and the pile-up distribution used in MC generation.
+
+=== Step 1.1: getting the data distribution ===
+The 2016 data distribution is calculated on LXPLUS by running
+<pre>
+pileupCalc.py -i luminosity_mask.json --inputLumiJSON /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/PileUp/pileup_latest.txt  --calcMode true --minBiasXsec 69200 --maxPileupBin 75 --numPileupBins 75  pileup_distribution_data16.root
+</pre>
+where <code>luminosity_mask.json</code> is the luminosity mask you used for processing the data. The luminosity masks I use are listed on [[Data]]. The final result of this script is a histogram that contains the pile-up distribution.
+
+<br>More documentation related to this calculation is available on the [https://twiki.cern.ch/twiki/bin/view/CMS/PileupJSONFileforData#Pileup_JSON_Files_For_Run_II PileupJSONFileforData Twiki page].
+
+=== Step 1.2: getting the MC distribution ===
+The pile-up distribution used in a particular MC sample depends on the sample's generation. For example, the <code>moriond17</code> distribution exists as a list in [https://github.com/cms-sw/cmssw/blob/CMSSW_8_0_X/SimGeneral/MixingModule/python/mix_2016_25ns_Moriond17MC_PoissonOOTPU_cfi.py#L25 <code>SimGeneral/MixingModule/python/mix_2016_25ns_Moriond17MC_PoissonOOTPU_cfi.py</code>].
+
+== Step 2: calculation ==

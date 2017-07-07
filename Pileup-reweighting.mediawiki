@@ -16,6 +16,6 @@ where <code>luminosity_mask.json</code> is the luminosity mask you used for proc
 === Step 1.2: getting the MC distribution ===
 The pile-up distribution used in a particular MC sample depends on the sample's generation. For example, the <code>moriond17</code> distribution exists as a list in [https://github.com/cms-sw/cmssw/blob/CMSSW_8_0_X/SimGeneral/MixingModule/python/mix_2016_25ns_Moriond17MC_PoissonOOTPU_cfi.py#L25 <code>SimGeneral/MixingModule/python/mix_2016_25ns_Moriond17MC_PoissonOOTPU_cfi.py</code>].
 
-<br>The distributions for the MC generations I use are saved in [https://github.com/elliot-hughes/fatjet_analysis/tree/master/Analyzers/FatjetAnalyzer/test/pileup_data <code>/Analyzers/FatjetAnalyzer/test/pileup_data</code>]. These histograms are created using the <code>get_pileup_distributions_mc.cc</code> macro, located in the same directory, which reads in the data I stored in <code>decortication/macros/pileup.cc</code>.
+The distributions for the MC generations I use are saved in [https://github.com/elliot-hughes/fatjet_analysis/tree/master/Analyzers/FatjetAnalyzer/test/pileup_data <code>/Analyzers/FatjetAnalyzer/test/pileup_data</code>]. These histograms are created using the <code>get_pileup_distributions_mc.cc</code> macro, located in the same directory, which reads in the data I stored in <code>decortication/macros/pileup.cc</code>.
 
 == Step 2: calculation ==

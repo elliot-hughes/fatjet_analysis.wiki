@@ -19,7 +19,7 @@ The pile-up distribution used in a particular MC sample depends on the sample's 
 The distributions for the MC generations I use are saved in [https://github.com/elliot-hughes/fatjet_analysis/tree/master/Analyzers/FatjetAnalyzer/test/pileup_data <code>/Analyzers/FatjetAnalyzer/test/pileup_data</code>]. These histograms are created using the <code>get_pileup_distributions_mc.cc</code> macro, located in the same directory, which reads in the official data I copied into <code>decortication/macros/pileup.cc</code>.
 
 == Step 2: calculation ==
-In an EDAnalyzer, you can calculate the pile-up re-weight factors for each event (after following the previous step) but including the following:
+In an [[EDAnalyzer]], you can calculate the pile-up re-weight factors for each event (after following the previous step) but including the following:
 <pre>
 #include "SimDataFormats/PileupSummaryInfo/interface/PileupSummaryInfo.h"
 #include "PhysicsTools/Utilities/interface/LumiReWeighting.h"

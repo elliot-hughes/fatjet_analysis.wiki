@@ -6,4 +6,4 @@ You can get the production cross section of a particular MiniAOD dataset by addi
 == My datasets ==
 I retrieved the following cross sections for samples I care about:
 * <code>ttbar_moriond17</code>: 730.6 &plusmn; 0.6 pb
-* <code>zjets_summer16</code>: 581.8 &plusmn; 0.6 pb
+* <code>zjets_moriond17</code>: 581.8 &plusmn; 0.6 pb

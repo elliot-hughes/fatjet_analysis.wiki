@@ -9,3 +9,4 @@ I retrieved the following cross sections for samples I care about (using about 1
 * <code>qcdp1000_moriond17</code>: 9.35 &plusmn; 0.02 pb
 * <code>wjets_moriond17</code>: 99.1 &plusmn; 0.2 pb
 * <code>zjets_moriond17</code>: 581.8 &plusmn; 0.1 pb (is this wrong?)
+* <code>zzto4q_moriond17</code>: 6.87 &plusmn; .03 pb

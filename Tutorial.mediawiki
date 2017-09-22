@@ -1,0 +1,1 @@
+# Prepare and install the code in a CMSSW area by following the [https://github.com/elliot-hughes/fatjet_analysis#prerequisites instructions on the main readme].

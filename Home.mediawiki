@@ -3,4 +3,4 @@
 * [[Sample generation using MadGraph]]
 
 = CMS documents =
-* Analysis note:
+* '''<code>AN-17-078</code>''' (AN): [http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2017/078 iCMS], [https://twiki.cern.ch/twiki/bin/view/CMS/AN2017078 Twiki]

@@ -3,3 +3,4 @@
 * [[Sample generation using MadGraph]]
 
 = CMS documents =
+* Analysis note:

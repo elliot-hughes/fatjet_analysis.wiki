@@ -1,4 +1,4 @@
-The Bayesian Analysis Toolkit (BAT) is a useful analysis framework. I present a few useful notes on its behavior below.
+The Bayesian Analysis Toolkit (BAT) is a useful analysis framework. There's good documentation on the [https://bat.mpp.mpg.de/?page=documentation](BAT website). I present a few useful notes on its behavior below.
 
 # Notes
 I'm using [version 1.0.0](https://github.com/bat/bat/tree/release-1.0), which was the most recent version available when I started this project.

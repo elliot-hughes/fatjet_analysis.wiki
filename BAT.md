@@ -6,10 +6,11 @@ I'm using [version 1.0.0](https://github.com/bat/bat/tree/release-1.0), which wa
 ## Getting started
 Generate a model skeleton and working area with this command:
 ```
-bat-project name name
+bat-project [name] [name]
 ```
+Compile the code by running `make` inside the `[name]` directory. Run the code by calling `./run[name]`.
 
 ## Code details
 
 ### PrintSummary
-```model->PrintSummary()``` is governed by code in [```src/BCEngineMCMC```](https://github.com/bat/bat/blob/cd781137e78cddf1ccaf9f6f0e9bec8150d8d72c/src/BCEngineMCMC.cxx#L2620).
+`model->PrintSummary()` is governed by code in [`src/BCEngineMCMC`](https://github.com/bat/bat/blob/cd781137e78cddf1ccaf9f6f0e9bec8150d8d72c/src/BCEngineMCMC.cxx#L2620).

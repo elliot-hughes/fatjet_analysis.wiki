@@ -14,3 +14,6 @@ I retrieved the following cross sections for samples I care about (using about 1
 * <code>wwto2l2q_moriond17</code>: 43.53e &plusmn; 0.03 pb (!)
 * <code>zzto4q_moriond17</code>: 6.87 &plusmn; 0.03 pb
 * <code>zzto2l2q_moriond17</code>: 0 (!)
+
+= SUSY production theory cross sections =
+Production for SUSY particles at 13 TeV are listed on [https://twiki.cern.ch/twiki/bin/view/LHCPhysics/SUSYCrossSections#Cross_sections_for_various_S_AN2 this Twiki].

@@ -1,2 +1,2 @@
-# Migrad
-[[Migrad]] is a minimization method that Minuit can use. I document it on my [[Migrad wiki page|Migrad]].
+# Basics
+You should typically use the [[Migrad]] method to minimize. I document it on my [[Migrad wiki page|Migrad]].

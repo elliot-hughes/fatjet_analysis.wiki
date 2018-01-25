@@ -1,1 +1,1 @@
-[&larr; wiki home](https://github.com/elliot-hughes/fatjet_analysis/wiki)
+[&larr; wiki home](https://github.com/elliot-hughes/fatjet_analysis/wiki) | [[Glossary]]

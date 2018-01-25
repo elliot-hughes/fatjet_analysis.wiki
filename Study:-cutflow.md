@@ -1,4 +1,4 @@
-This page is for things relating to [`study_cutflow`](https://github.com/elliot-hughes/fatjet_analysis/tree/master/Analyzers/FatjetAnalyzer/test/analysis/study_cutflow).
+This page is for things relating to [`study_cutflow`](https://github.com/elliot-hughes/fatjet_analysis/tree/master/Analyzers/FatjetAnalyzer/test/analysis/study_cutflow), scripts that produce information relating to the successive application of cuts to the samples of interest.
 
 # Workflow
 1. `python cutflow_plotter.py`: produces the basic cutflow plots that contain all of the important cutflow values.

@@ -1,1 +1,4 @@
-I use the [Bayesian Analysis Toolkit (BAT)](https://bat.mpp.mpg.de/?page=home) to fit analysis regions simultaneously, as [[Theta]] doesn't easily allow me to morph my templates correctly. My BAT-specific code is available in the [`fatjet_bat`](https://github.com/elliot-hughes/fatjet_bat) repository. More documentation is available in [its wiki](https://github.com/elliot-hughes/fatjet_bat/wiki).
+I use the [Bayesian Analysis Toolkit (BAT)](https://bat.mpp.mpg.de/?page=home) to set limits on signal production, as [[Theta]] doesn't easily allow me to morph my templates correctly. My BAT-specific code is available in the [`fatjet_bat`](https://github.com/elliot-hughes/fatjet_bat) repository. More documentation is available in [its wiki](https://github.com/elliot-hughes/fatjet_bat/wiki).
+
+# History
+I starting using BAT to fit analysis regions simultaneously, a task I performed in response to convener questions about signal contamination. In the end, I dropped that method, but I still used BAT to set limits.

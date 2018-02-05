@@ -1,4 +1,4 @@
-= Documentation =
+= General CMS documentation =
 * [[Grid configuration]]
 * [[Sample generation using MadGraph]]
 

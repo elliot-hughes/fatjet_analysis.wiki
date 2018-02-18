@@ -24,6 +24,6 @@ root [10] jetht->Scan("phi[0]:eta[0]:pt[0]:m_p[0]:phi[1]:eta[1]:pt[1]:m_p[1]:mav
 * 27982717 * 0.64858008 * -0.3485198 * 1054.25913 * 527.002382 * -2.4667631 * -0.0829322 * 974.162904 * 507.759270 * 517.380826 *     281641 *        140 *  230199660 *
 * 28465682 * 1.02166275 * 0.69154011 * 572.823693 * 347.421535 * -2.0123244 * 0.44679210 * 573.722140 * 307.226316 * 327.323926 *     282814 *        109 *  213020712 *
 ```
-These are the events we want to display. To get the [[ROOT]] files in which these events are stored, you need to use the [`edmPickEvents.py` script](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookPickEvents).
+These are the events we want to display. To get the [[ROOT]] files in which these events are stored, you need to use the [`edmPickEvents.py` script](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookPickEvents). **Note:** this script fails in `CMSSW_8_0_28`, use `CMSSW_9_*`.
 
 The best event we've found so far is `276244:716:1077745312`, which is in `jetht16c`.

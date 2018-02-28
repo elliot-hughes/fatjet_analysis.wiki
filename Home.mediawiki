@@ -1,6 +1,7 @@
 = General CMS documentation =
 * [[Grid configuration]]
 * [[Sample generation using MadGraph]]
+* [[Styling plots]]
 
 = Analysis documentation =
 * [[Glossary]]

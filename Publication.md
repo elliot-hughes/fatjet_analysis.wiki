@@ -14,6 +14,8 @@ The publication steps are the following:
 The [ArcCollaborationWideReview](https://twiki.cern.ch/twiki/bin/viewauth/CMS/ArcCollaborationWideReview) twiki has a nice visualization of these steps and provides detailed information for the later steps.
 
 # Technical details
+*(Complete documentation is available in the [CMS document TDR](https://svnweb.cern.ch/cern/wsvn/tdr2/utils/trunk/general/notes_for_authors.pdf).)*
+
 To format a paper in PRL style, use
 ```
 tdr --style paper --aps="prd,reprint,longbibliography" b EXO-17-022 
@@ -23,5 +25,6 @@ tdr --style paper --aps="prd,reprint,longbibliography" b EXO-17-022
 1. [**Before and after FR:** checklist for journal submission](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PaperSubmissionPrep) (PaperSubmissionPrep)
 
 # Resources
+* [Technical documentation](https://svnweb.cern.ch/cern/wsvn/tdr2/utils/trunk/general/notes_for_authors.pdf) (PDF)
 * [Official language rules](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubGuidelines) (PubGuidelines)
 * [Official detector and object descriptions](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubDetector) (PubDetector)

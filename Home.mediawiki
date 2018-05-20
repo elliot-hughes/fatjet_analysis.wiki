@@ -2,6 +2,7 @@
 * [[Grid configuration]]
 * [[Sample generation using MadGraph]]
 * [[Styling plots]]
+* [[Publication]]
 
 = Analysis documentation =
 * [[Glossary]]

@@ -16,7 +16,7 @@ The [ArcCollaborationWideReview](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Ar
 # Technical details
 To format a paper in PRL style, use
 ```
-tdr --style paper --aps="prd,reprint,longbibliography" b [CADI-LINE] 
+tdr --style paper --aps="prd,reprint,longbibliography" b EXO-17-022 
 ```
 
 # Important checklists

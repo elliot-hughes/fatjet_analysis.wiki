@@ -23,4 +23,5 @@ tdr --style paper --aps="prd,reprint,longbibliography" b EXO-17-022
 1. [**Before and after FR:** checklist for journal submission](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PaperSubmissionPrep) (PaperSubmissionPrep)
 
 # Resources
+* [Official language rules](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubGuidelines) (PubGuidelines)
 * [Official detector and object descriptions](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubDetector) (PubDetector)

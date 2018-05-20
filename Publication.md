@@ -13,6 +13,12 @@ The publication steps are the following:
 
 The [ArcCollaborationWideReview](https://twiki.cern.ch/twiki/bin/viewauth/CMS/ArcCollaborationWideReview) twiki has a nice visualization of these steps and provides detailed information for the later steps.
 
+# Technical details
+To format a paper in PRL style, use
+```
+tdr --style paper --aps="prd,reprint,longbibliography" b [CADI-LINE] 
+```
+
 # Important checklists
 1. [**Before and after FR:** checklist for journal submission](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PaperSubmissionPrep) (PaperSubmissionPrep)
 

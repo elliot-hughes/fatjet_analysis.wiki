@@ -26,5 +26,6 @@ tdr --style paper --aps="prd,reprint,longbibliography" b EXO-17-022
 
 # Resources
 * [Technical documentation](https://svnweb.cern.ch/cern/wsvn/tdr2/utils/trunk/general/notes_for_authors.pdf) (PDF)
+    * Information about supplemental figures in Section 4.9
 * [Official language rules](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubGuidelines) (PubGuidelines)
 * [Official detector and object descriptions](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubDetector) (PubDetector)
